@@ -12,7 +12,7 @@ public class PyramidPattern {
             for (int k = 1; k <= (2 * i - 1); k++) {
                 System.out.print("*");
             }
-
+#testing the git
             // Move to next line
             System.out.println();
         }
